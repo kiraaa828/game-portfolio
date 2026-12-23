@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395 200"><filter id="ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".16 .34" numOctaves="3" result="f"/><feDisplacementMap in="SourceGraphic" in2="f" scale="4"/></filter><g fill="#fffaf0" filter="url(#ink)" transform="translate(10,4) skewX(-8)">
+<path d="M47 21 Q77 21 131 8 L148 16 125 42 137 47 55 58 54 50 110 39 119 23 56 35ZM51 40 Q66 42 68 47 L61 68 Q66 79 132 64 L150 43 149 64 Q170 75 143 80 88 92 55 82 39 77 51 40Z"/>
+<path d="M18 115 Q74 107 162 91 L183 96 178 101 Q99 108 31 130ZM68 88 L89 91 Q83 158 23 178 71 142 68 88ZM112 84 L133 88 126 175 119 190 111 173Z"/>
+<path d="M248 9 L269 14 Q253 43 208 68 Q235 39 248 9ZM249 30 L301 15 318 23 Q306 43 266 74 L291 32 249 43Z"/>
+<path fill-rule="evenodd" d="M233 66 L252 68 334 48 351 58 331 106 317 103 241 120 239 111 319 92 327 64 246 80 238 145 Q239 164 340 145 L363 110 362 141 Q391 161 337 165 244 181 227 161 219 155 233 66Z"/>
+<path d="M279 68 L297 68 283 105 271 107Z M16 123 L96 107 35 123ZM240 171 L350 159 267 173Z"/></g></svg>
